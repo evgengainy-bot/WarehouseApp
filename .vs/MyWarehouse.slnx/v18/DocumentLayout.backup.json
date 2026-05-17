@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\productswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\productswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\productswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\productswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\warehouseswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\warehouseswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\warehouseswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\warehouseswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\selectedcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\selectedcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\organizationdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\organizationdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\organizationdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\organizationdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\warehousedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\warehousedialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\warehousedialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\warehousedialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\confirmdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\confirmdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\confirmdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\confirmdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\organizationswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\organizationswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\views\\organizationswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\views\\organizationswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\models\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\models\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\models\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\models\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\mywarehouse\\mywarehouse\\appcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60B2149C-4442-E787-6085-35F3B44D4B75}|MyWarehouse\\MyWarehouse.csproj|solutionrelative:mywarehouse\\appcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WarehousesWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\WarehousesWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\WarehousesWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\WarehousesWindow.xaml.cs",
+              "RelativeToolTip": "MyWarehouse\\Views\\WarehousesWindow.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:34:07.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WarehousesWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\WarehousesWindow.xaml",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\WarehousesWindow.xaml",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\WarehousesWindow.xaml",
+              "RelativeToolTip": "MyWarehouse\\Views\\WarehousesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T14:33:52.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SelectedContext.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\SelectedContext.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\SelectedContext.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\SelectedContext.cs",
+              "RelativeToolTip": "MyWarehouse\\SelectedContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:24:46.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\ProductsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\ProductsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\ProductsWindow.xaml.cs",
+              "RelativeToolTip": "MyWarehouse\\Views\\ProductsWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:15:21.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\ProductsWindow.xaml",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\ProductsWindow.xaml",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\ProductsWindow.xaml",
+              "RelativeToolTip": "MyWarehouse\\Views\\ProductsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T14:15:12.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrganizationDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\OrganizationDialog.xaml.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\OrganizationDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\OrganizationDialog.xaml.cs",
+              "RelativeToolTip": "MyWarehouse\\Views\\OrganizationDialog.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:01:08.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrganizationDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\OrganizationDialog.xaml",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\OrganizationDialog.xaml",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\OrganizationDialog.xaml",
+              "RelativeToolTip": "MyWarehouse\\Views\\OrganizationDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T14:00:55.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WarehouseDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\WarehouseDialog.xaml.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\WarehouseDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\WarehouseDialog.xaml.cs",
+              "RelativeToolTip": "MyWarehouse\\Views\\WarehouseDialog.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:57:17.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WarehouseDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\WarehouseDialog.xaml",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\WarehouseDialog.xaml",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\WarehouseDialog.xaml",
+              "RelativeToolTip": "MyWarehouse\\Views\\WarehouseDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T13:57:02.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConfirmDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\ConfirmDialog.xaml.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\ConfirmDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\ConfirmDialog.xaml.cs",
+              "RelativeToolTip": "MyWarehouse\\Views\\ConfirmDialog.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:56:22.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConfirmDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\ConfirmDialog.xaml",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\ConfirmDialog.xaml",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\ConfirmDialog.xaml",
+              "RelativeToolTip": "MyWarehouse\\Views\\ConfirmDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T13:56:16.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrganizationsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\OrganizationsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\OrganizationsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\OrganizationsWindow.xaml.cs",
+              "RelativeToolTip": "MyWarehouse\\Views\\OrganizationsWindow.xaml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAIwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:53:29.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrganizationsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\OrganizationsWindow.xaml",
+              "RelativeDocumentMoniker": "MyWarehouse\\Views\\OrganizationsWindow.xaml",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Views\\OrganizationsWindow.xaml",
+              "RelativeToolTip": "MyWarehouse\\Views\\OrganizationsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T13:53:06.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Models\\OrderItem.cs",
+              "RelativeToolTip": "MyWarehouse\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:41:44.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Models\\Order.cs",
+              "RelativeToolTip": "MyWarehouse\\Models\\Order.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:41:27.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Models\\Product.cs",
+              "RelativeToolTip": "MyWarehouse\\Models\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:29:26.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Warehouse.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Models\\Warehouse.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Models\\Warehouse.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Models\\Warehouse.cs",
+              "RelativeToolTip": "MyWarehouse\\Models\\Warehouse.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:29:06.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Organization.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Models\\Organization.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\Models\\Organization.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\Models\\Organization.cs",
+              "RelativeToolTip": "MyWarehouse\\Models\\Organization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:28:37.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\App.xaml.cs",
+              "RelativeToolTip": "MyWarehouse\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:20:20.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\App.xaml",
+              "RelativeDocumentMoniker": "MyWarehouse\\App.xaml",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\App.xaml",
+              "RelativeToolTip": "MyWarehouse\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T13:20:17.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppContext.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\AppContext.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\AppContext.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\AppContext.cs",
+              "RelativeToolTip": "MyWarehouse\\AppContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:20:06.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MyWarehouse\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\MainWindow.xaml",
+              "RelativeToolTip": "MyWarehouse\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-17T13:18:32.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MyWarehouse\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\MyWarehouse\\MyWarehouse\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MyWarehouse\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T13:18:30.966Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
